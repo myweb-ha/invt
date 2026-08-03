@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>for moka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="heart">
+        <button id="secretButton"></button>
+    </div>
+
+    <div id="secretContent" class="hidden">
+
+        <input 
+            type="password" 
+            id="passwordInput"
+            placeholder="Enter secret word"
+        >
+
+        <p id="errorMessage" class="hidden">
+            Incorrect password. Try again.
+        </p>
+
+        <button id="helpButton" class="hidden">
+            Help
+        </button>
+
+        <p id="helpMessage" class="hidden">
+            Hint: Think of a concept that connects everything.
+            (Separate souls, one connection.)
+         </p>
+         </div>
+
+     <div id="newScreen">
+
+    <div id="newWindow">
+
+        <img id="topImage"
+             class="image1"
+             src="qst image 2.png"
+             alt="">
+
+        <div id="invitationBox">
+
+            <h1>✨Official invitation to a friend date✨</h1>
+
+            <p>Will you accept this invitation?</p>
+
+            <small>(Feel free to chose no)</small>
+
+            <div id="invitationButtons">
+                <button id="yesButton">YES</button>
+                <button id="noButton">NO</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="secondWindow">
+
+        <img id="secondImage"
+             src="yes image 2.png"
+             alt="">
+
+        <div id="planningBox">
+
+            <h2>Let's plan it :</h2>
+
+            <label for="datePicker">Pick a day :</label>
+
+            <input type="date" id="datePicker">
+
+            <label for="hourPicker">Pick the moment :</label>
+
+            <select id="hourPicker">
+
+                <option value="" disabled selected>
+                    Select an hour
+                </option>
+                <option value="11 AM">11 AM</option>
+                <option value="12 PM">12 PM</option>
+                <option value="5 PM">5 PM</option>
+                <option value="6 PM">6 PM</option>
+                <option value="7 PM">7 PM</option>
+                <option value="8 PM">8 PM</option>
+                <option value="All Day">All Day</option>
+
+            </select>
+
+
+            <button id="nextButton">NEXT</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div id="thirdWindow">
+
+    <img id="thirdImage" src="qst image 2.png" alt="">
+
+    <div id="thirdBox">
+
+        <h2>Pick our destiny</h2>
+
+        <div id="placesContainer">
+
+    <div class="place">
+        <div class="placeName">La Cabane</div>
+        <button class="placeButton">
+            <img src="la cabane.jpeg" alt="">
+        </button>
+    </div>
+
+    <div class="place">
+        <div class="placeName">La Veranda</div>
+        <button class="placeButton">
+            <img src="veranda.jpeg" alt="">
+        </button>
+    </div>
+
+    <div class="place">
+        <div class="placeName">Hafida Food</div>
+        <button class="placeButton">
+            <img src="hafida.jpeg" alt="">
+        </button>
+    </div>
+
+    <div class="place">
+        <div class="placeName">Centre Equestre</div>
+        <button class="placeButton">
+            <img src="centre .jpeg" alt="">
+        </button>
+    </div>
+
+    <div class="place">
+        <div class="placeName">Family Land</div>
+        <button class="placeButton">
+            <img src="family land.jpeg" alt="">
+        </button>
+    </div>
+
+    <div class="place">
+        <div class="placeName">Beach</div>
+        <button class="placeButton">
+            <img src="beach.jpg" alt="">
+        </button>
+    </div>
+
+</div>
+
+<button id="placeNextButton">NEXT</button>
+
+    </div>
+
+</div>
+
+<div id="fourthWindow">
+    <img id="fourthImage" src="pinky promise.png" alt="">
+    <div id="fourthBox">
+        <h2>date confirmation</h2>
+        <p id="confirmationText">
+        For legal and totally unnecessary reasons:<br>
+        This is not a date-date...<br>
+        it's a friend date with zero romance and maximum fun.
+    </p>
+    <p id="confirmationText2">
+        
+        I, MOKA , by signing this document I officially confirm that:<br>
+          - I am coming with no excuses and no disappearing.<br>
+          - I will respect the details of our date below.
+    </p>
+
+        <div class="summary">
+
+            <p>
+                <strong>The Day:</strong>
+                <span id="finalDate"></span>
+            </p>
+
+            <p>
+                <strong>The Time:</strong>
+                <span id="finalHour"></span>
+            </p>
+
+            <p>
+                <strong>The Place:</strong>
+                <span id="finalPlace"></span>
+            </p>
+
+        </div>
+    </div>
+    <div id="signatureArea">
+    <div id="signatureTitle">Signature</div>
+    <canvas id="signatureCanvas" width="180" height="80"></canvas>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
